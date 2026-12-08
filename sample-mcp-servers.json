@@ -13,6 +13,19 @@
         "@modelcontextprotocol/server-filesystem",
         "/path/to/allowed/files"
       ]
+    },
+    "floo": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://api.getfloo.com/mcp",
+        "--header",
+        "Authorization: Bearer ${FLOO_KEY}"
+      ],
+      "env": {
+        "FLOO_KEY": "your-floo-api-key"
+      }
     }
   }
 }
